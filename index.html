@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smith Web Build</title>
+<meta name="claude:search" content="Business website for a local web designer: custom websites, AI phone answering and automation training, local search and reviews for small companies. Dark blue and orange poster style with a photo, service list, past work and a quote request form. Also called a web agency landing page or freelancer portfolio.">
+<meta name="description" content="Smith Web Build: custom websites and AI automation for local businesses in Edgewood, TX and East Texas. Justin Smith builds your site, sets up AI that answers your calls, and comes by in person to help.">
+<meta property="og:title" content="Smith Web Build | Websites and AI for local businesses">
+<meta property="og:description" content="Websites, local search and AI phone answering for East Texas businesses, from Justin Smith in Edgewood, TX.">
+<meta property="og:image" content="https://smithwebbuild.com/justin.jpg">
+<meta property="og:url" content="https://smithwebbuild.com/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://smithwebbuild.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 3l25 14.5v29L32 61 7 46.5v-29z' fill='%230b1b3a'/%3E%3Cpath d='M43 22H26l-5 5 5 5h12l5 5-5 5H21' fill='none' stroke='%232f6cf0' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Smith Web Build","founder":"Justin Smith","url":"https://smithwebbuild.com/","image":"https://smithwebbuild.com/justin.jpg","telephone":"+1-903-347-8472","email":"justin722c@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Edgewood","addressRegion":"TX","addressCountry":"US"},"areaServed":["Edgewood","Wills Point","Canton","Grand Saline","Van","Fruitvale","Mineola","Terrell","Forney","East Texas"],"description":"Custom websites, SEO and AI automation for local businesses."}</script>
+<style>
+:root{color-scheme:light dark;--nv:#0b1b3a;--nv2:#10264f;--bl:#2f6cf0;--bl2:#1f55c8;--or:#f5a524;--wh:#fff;
+--bg:light-dark(#ffffff,#0a1631);--bg2:light-dark(#eef3fd,#0f2045);--ink:light-dark(#0b1b3a,#eaf0fb);--mute:light-dark(#46557a,#a9b7d6);--card:light-dark(#fff,#132a57);--line:light-dark(#d9e2f3,#22386a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.06;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{font-size:17px;color:var(--mute);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font:700 16px Montserrat,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.or{background:var(--or);color:#1a1300}.btn.or:hover{background:#ffb83f}
+.btn.ln{border-color:rgba(255,255,255,.55);color:#fff}.btn.ln:hover{background:rgba(255,255,255,.1)}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(11,27,58,.94);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+header .in{display:flex;align-items:center;gap:20px;height:68px;padding:0 max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px/1 Montserrat,sans-serif}
+.logo small{display:block;color:#7fa6ff;font-size:12px;font-weight:700;margin-top:3px}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;opacity:.85}nav a:hover{opacity:1;color:var(--or)}
+header .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;background:var(--nv);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(rgba(80,130,240,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(80,130,240,.09) 1px,transparent 1px);background-size:44px 44px}
+.stripe{position:absolute;z-index:-1;top:-20%;bottom:-20%;left:20%;width:150px;background:var(--bl);transform:skewX(-18deg)}
+.stripe.o{left:calc(20% + 168px);width:22px;background:var(--or)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(40px,6vw,88px) max(5vw,16px) clamp(48px,7vw,96px);max-width:1300px}
+.ph{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.ph .ring{position:absolute;inset:0;border-radius:50%;border:4px solid var(--or)}
+.ph .ring2{position:absolute;inset:4.5%;border-radius:50%;border:10px solid var(--bl);background:#0b1b3a}
+.ph img{position:absolute;inset:calc(4.5% + 10px);width:calc(91% - 20px);height:calc(91% - 20px);border-radius:50%;object-fit:cover}
+.ph .tag{position:absolute;right:-2%;bottom:9%;background:#fff;color:var(--nv);border-radius:12px;padding:10px 14px;font:700 14px/1.25 Montserrat,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ph .tag b{display:block;color:var(--bl2);font-size:12px}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:900}
+.role{color:var(--or);font:700 clamp(16px,1.8vw,20px) Montserrat,sans-serif;margin-bottom:14px}
+.hero .lead{color:#c9d6f2;font-size:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px;color:#c9d6f2;font-size:15px}
+.chips span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--or);margin-right:8px;vertical-align:2px}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}.ph{max-width:320px;order:-1}.stripe{left:62%;bottom:auto;height:420px;top:-60px}.stripe.o{left:calc(62% + 168px)}}
+
+/* local strip */
+.local{background:var(--bl);color:#fff}
+.local .in{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px;padding:22px max(5vw,16px);max-width:1300px}
+.local p{font:700 18px/1.35 Montserrat,sans-serif;flex:1 1 320px}
+.local ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.local li{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:36px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.svc .ic{width:48px;height:48px;border-radius:12px;background:var(--nv);display:grid;place-items:center}
+.svc .ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc p{color:var(--mute)}
+.svc ul{margin:4px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+#svcs{grid-template-columns:repeat(6,minmax(0,1fr))}#svcs .svc{grid-column:span 2}#svcs .svc.w{grid-column:span 3}
+@media(max-width:900px){#svcs{grid-template-columns:repeat(2,minmax(0,1fr))}#svcs .svc,#svcs .svc.w{grid-column:span 1}}
+@media(max-width:600px){#svcs{grid-template-columns:1fr}}
+.svc.big{grid-column:1/-1!important;background:var(--nv);color:#fff;border:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;padding:clamp(24px,4vw,44px)}
+.svc.big h3{font-size:clamp(24px,3vw,32px)}
+.svc.big p,.svc.big ul{color:#c9d6f2}
+.svc.big .ic{background:var(--or)}.svc.big .ic svg{stroke:#1a1300}
+@media(max-width:760px){.svc.big{grid-template-columns:1fr}}
+
+/* AI call demo */
+.call{background:#fff;color:var(--nv);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:15px;box-shadow:0 14px 40px rgba(0,0,0,.3);align-self:center}
+.call .top{display:flex;justify-content:space-between;font:700 13px Montserrat,sans-serif;color:#46557a}
+.call .top b{color:#d93636}
+.msg{border-radius:12px;padding:9px 12px;max-width:88%}
+.msg.in2{background:#eef3fd;align-self:flex-start}
+.msg.out{background:var(--bl);color:#fff;align-self:flex-end}
+.call .note{font-size:13px;color:#46557a;border-top:1px solid #e2e8f4;padding-top:8px}
+
+/* work */
+.work{background:var(--bg2)}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/10;position:relative;padding:12px}
+.shot .bar{display:flex;gap:5px;margin-bottom:10px}.shot .bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55)}
+.shot .t{font:800 clamp(20px,2.4vw,26px)/1.05 Montserrat,sans-serif}
+.shot .s{font-size:13px;opacity:.85;margin-top:6px}
+.shot .pill{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:8px;font:700 13px Montserrat,sans-serif}
+.proj .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.proj .k{font-size:13px;font-weight:600;color:var(--bl)}
+.proj p{color:var(--mute);font-size:15px}
+.proj a.go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--bl);text-decoration:none}
+.proj a.go:hover{text-decoration:underline}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:36px;counter-reset:s}
+.step{border-top:4px solid var(--bl);padding-top:16px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--mute);font-size:15px}
+.step:last-child{border-color:var(--or)}
+
+/* about */
+.about{background:var(--nv);color:#fff}
+.about .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.about img{border-radius:20px;border:4px solid var(--bl);aspect-ratio:1;object-fit:cover;width:100%;max-width:380px}
+.about .lead{color:#c9d6f2}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:14px;margin-top:26px}
+.facts div{border-left:3px solid var(--or);padding-left:12px}
+.facts b{display:block;font:800 22px Montserrat,sans-serif}
+.facts span{color:#c9d6f2;font-size:14px}
+@media(max-width:760px){.about .in{grid-template-columns:1fr}.about img{max-width:260px}}
+
+/* contact */
+.contact .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+.ways{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.ways a,.ways div{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:17px;font-weight:600}
+.ways svg{width:22px;height:22px;flex:none;stroke:var(--bl);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .f{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px Inter,system-ui,sans-serif;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+fieldset{grid-column:1/-1;border:0;margin:0;padding:0}
+legend{font-size:14px;font-weight:600;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{flex-direction:row;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-weight:500;cursor:pointer;min-height:44px}
+.opts input{min-height:0;width:18px;height:18px;accent-color:var(--bl)}
+form .btn{grid-column:1/-1}
+#done{grid-column:1/-1;color:var(--mute);font-size:14px}
+@media(max-width:760px){.contact .in,form{grid-template-columns:1fr}}
+
+footer{background:#071330;color:#c9d6f2;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding:28px max(5vw,16px);max-width:1300px}
+footer a{text-decoration:none}footer a:hover{color:var(--or)}
+.mbar{display:none}
+@media(max-width:600px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:sticky;bottom:0;z-index:20;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--nv)}.mbar .btn{min-height:46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#top" aria-label="Smith Web Build home">
+    <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3l25 14.5v29L32 61 7 46.5v-29z" fill="#fff"/><path d="M32 9l20 11.5v23L32 55 12 43.5v-23z" fill="#0b1b3a"/><path d="M43 22H26l-5 5 5 5h12l5 5-5 5H21" fill="none" stroke="#2f6cf0" stroke-width="6" stroke-linejoin="round"/></svg>
+    <span>SMITH<small>WEB BUILD</small></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a><a href="#ai">AI automation</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn or" href="tel:+19033478472">Call (903) 347-8472</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="stripe"></div><div class="stripe o"></div>
+  <div class="in">
+    <div class="ph">
+      <div class="ring"></div><div class="ring2"></div>
+      <img src="justin.jpg" alt="Justin Smith, owner of Smith Web Build" width="600" height="600">
+      <div class="tag"><b>Based in</b>Edgewood, TX</div>
+    </div>
+    <div>
+      <p class="role">Justin Smith · Website builder &amp; developer</p>
+      <h1>Websites and AI that bring local businesses more customers</h1>
+      <p class="lead">I build fast, good-looking websites for East Texas businesses, get you found on Google, and set up AI that answers your phone when you can't. I'm right here in Edgewood, so I can come by your shop and help in person.</p>
+      <div class="cta">
+        <a class="btn or" href="#contact">Get a free consult</a>
+        <a class="btn ln" href="#work">See sites I've built</a>
+      </div>
+      <div class="chips"><span>Custom websites</span><span>E-commerce</span><span>SEO</span><span>Responsive design</span><span>AI training</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="local" aria-label="Service area"><div class="in">
+  <p>Local and close by. I'll meet you at your business, not on a support ticket.</p>
+  <ul><li>Edgewood</li><li>Wills Point</li><li>Canton</li><li>Grand Saline</li><li>Van</li><li>Fruitvale</li><li>Mineola</li><li>Terrell</li><li>Forney</li></ul>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+  <h2>What I do for your business</h2>
+  <p class="lead">One local person for your website, your Google presence and the AI tools that keep leads from slipping through the cracks.</p>
+  <div class="grid" id="svcs"></div>
+</div></section>
+
+<section class="band work" id="work"><div class="in">
+  <h2>Sites I've built</h2>
+  <p class="lead">These are live businesses and listings I run myself. Click through and see exactly what you'd get.</p>
+  <div class="grid" id="projs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))"></div>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+  <h2>How it works</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band about" id="about"><div class="in">
+  <img src="justin.jpg" alt="Justin Smith" width="600" height="600" loading="lazy">
+  <div>
+    <h2>Hi, I'm Justin</h2>
+    <p class="lead">I live and work in Edgewood, Texas. Besides building websites, I run my own businesses here: Iron Horse Services, a real estate team and home buying. Every tool I'll set up for you is one I use myself to win customers, answer leads fast and stay on top of follow-ups.</p>
+    <p class="lead">You won't get passed around. You get my cell, and if something needs fixing I can drive over and sit down with you.</p>
+    <div class="facts">
+      <div><b>Edgewood, TX</b><span>Home base</span></div>
+      <div><b>East Texas</b><span>On-site visits</span></div>
+      <div><b>Nationwide</b><span>Remote clients welcome</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+  <div>
+    <h2>Let's talk about your business</h2>
+    <p class="lead">Tell me a little about what you need. I'll call you back, and we can meet at your place or over the phone. The first consult is free.</p>
+    <div class="ways">
+      <a href="tel:+19033478472"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(903) 347-8472</a>
+      <a href="mailto:justin722c@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>justin722c@gmail.com</a>
+      <div><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Edgewood, TX · Serving East Texas and clients nationwide</div>
+    </div>
+  </div>
+  <form id="qf" novalidate>
+    <label>Your name<input id="q-name" name="name" required autocomplete="name"></label>
+    <label>Business name<input id="q-biz" name="business" autocomplete="organization"></label>
+    <label>Phone<input id="q-phone" name="phone" type="tel" required autocomplete="tel"></label>
+    <label>Email<input id="q-email" name="email" type="email" autocomplete="email"></label>
+    <fieldset><legend>What can I help with?</legend><div class="opts" id="q-opts"></div></fieldset>
+    <label class="f">Anything else?<textarea id="q-msg" name="message" placeholder="What does your business do, and what would you like fixed or built?"></textarea></label>
+    <button class="btn or" type="submit">Send my request</button>
+    <p id="done" aria-live="polite">This opens your email app with your request filled in. Prefer to talk? Call or text (903) 347-8472.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <span>© <span id="yr">2026</span> Smith Web Build · Justin Smith · Edgewood, TX</span>
+  <span><a href="tel:+19033478472">(903) 347-8472</a> · <a href="mailto:justin722c@gmail.com">justin722c@gmail.com</a></span>
+</div></footer>
+
+<div class="mbar"><a class="btn or" href="tel:+19033478472">Call Justin</a><a class="btn ln" href="#contact">Free consult</a></div>
+
+<script>
+{
+const I={
+  web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/>',
+  bot:'<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/>',
+  pin:'<path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+  star:'<path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>',
+  cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/>',
+  wrench:'<path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/>',
+  share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>'
+};
+const ic=k=>`<div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg></div>`;
+const svcs=[
+  {k:'web',t:'Custom websites',d:'A site built around your business, not a template with your name dropped in.',l:['Looks right on phones first','Click-to-call and quote forms','Online booking and e-commerce','Edits whenever you need them']},
+  {k:'pin',t:'Google and local SEO',d:'Show up when people nearby search for what you do.',l:['Google Business Profile setup and cleanup','Local search keywords for your towns','Listed in maps, Apple and Bing','AI search ready (ChatGPT, Google AI)']},
+  {k:'star',t:'Reviews on autopilot',d:'More 5-star reviews without having to ask every customer yourself.',l:['Automatic review request texts after a job','Reply drafts for every review','Your best reviews shown on your site']},
+  {k:'share',t:'Social posts and ads',d:'Steady Facebook and Instagram posts, plus local ads that reach your area.',l:['Monthly content made with AI, approved by you','Facebook and Instagram ads for your towns','Flyers and graphics to match']},
+  {k:'wrench',t:'Website care plan',d:'I host your site, keep it up, and make your changes. You just text me.',l:['Hosting and your domain handled','Text-in edits, done fast','Monthly check on calls and leads']}
+];
+const big=`<article class="svc big" id="ai">
+  <div>${ic('bot')}<h3 style="margin-top:14px">AI training and automation</h3>
+    <p style="margin-top:10px">I'll set up AI inside your business so you stop losing jobs to missed calls and slow replies, then train you and your crew to use it.</p>
+    <ul><li>AI receptionist that answers every call, 24/7, and books appointments</li><li>Missed-call text back within seconds</li><li>Automatic follow-ups for quotes and leads</li><li>Hands-on training for you and your staff, at your shop</li><li>Everyday AI for writing posts, emails, estimates and more</li></ul>
+    <a class="btn or" href="#contact" style="margin-top:18px;align-self:flex-start">Set up my AI receptionist</a>
+  </div>
+  <div class="call" aria-label="Example of a missed-call text conversation">
+    <div class="top"><span>Text messages</span><b>Missed call · 6:42 PM</b></div>
+    <div class="msg out">Hi, this is Mike's Plumbing. Sorry we missed your call! How can we help?</div>
+    <div class="msg in2">Water heater is leaking. Can someone come tomorrow?</div>
+    <div class="msg out">We can be there tomorrow at 9:00 AM or 1:30 PM. Which works best?</div>
+    <div class="msg in2">9 works</div>
+    <div class="msg out">You're booked for 9:00 AM. We'll text when we're on the way.</div>
+    <p class="note">Example of an AI text-back for a sample business</p>
+  </div>
+</article>`;
+document.getElementById('svcs').innerHTML=
+  big+
+  svcs.map((s,i)=>`<article class="svc${i>2?' w':''}">${ic(s.k)}<h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+/* Portfolio. Add or change a link by editing url. An empty url hides the button. */
+const projs=[
+  {t:'Iron Horse Car Detailing',k:'Service business · Edgewood, TX',d:'Hand-wash and full detail packages with prices, before and after photos and one-tap booking. Built in Edgewood Bulldog purple and gold.',url:'https://ironhorsedetailingtx.com/',bg:'linear-gradient(135deg,#3a0660,#4b0d80)',fg:'#fff',pc:'#ffd21f',pt:'#2a0447',s:'Car detailing · Edgewood, TX',p:'Book a detail'},
+  {t:'Iron Horse Home Services',k:'Home services and home buyers',d:'Lead site for home services and a "we buy houses" offer, built to turn local searches into phone calls.',url:'',bg:'linear-gradient(135deg,#14213d,#24395f)',fg:'#fff',pc:'#f5a524',pt:'#1a1300',s:'Sell your house as-is',p:'Get my cash offer'},
+  {t:'4141 Plateau Dr',k:'Real estate listing site',d:'A single-property website with photos, features and a showing request, so buyers find it outside the MLS.',url:'',bg:'linear-gradient(160deg,#2f6cf0,#0b1b3a)',fg:'#fff',pc:'#fff',pt:'#0b1b3a',s:'Just listed',p:'Schedule a showing'},
+  {t:'761 County Road 2910',k:'Real estate listing site',d:'Country property listing page with the land, the home and the drive in, made to share on Facebook and in texts.',url:'',bg:'linear-gradient(160deg,#c98a1b,#7a4b0a)',fg:'#fff',pc:'#fff',pt:'#5a3606',s:'Land and home for sale',p:'See the property'}
+];
+document.getElementById('projs').innerHTML=projs.map(p=>`<article class="proj">
+  <div class="shot" style="background:${p.bg};color:${p.fg}" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="t">${p.t}</div><div class="s">${p.s}</div><span class="pill" style="background:${p.pc};color:${p.pt}">${p.p}</span></div>
+  <div class="bd"><span class="k">${p.k}</span><h3>${p.t}</h3><p>${p.d}</p>${p.url?`<a class="go" href="${p.url}" target="_blank" rel="noopener">Visit the live site →</a>`:''}</div>
+</article>`).join('');
+
+const steps=[
+  ['Free consult','We meet at your business or by phone. I learn how you get customers today.'],
+  ['Plan and quote','You get a clear plan and a flat price before any work starts.'],
+  ['Build and set up','I build your site and AI tools and show you a preview to approve.'],
+  ['Launch and train','We go live, and I train you and your team in person.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const opts=['New website','Website redo','AI phone answering','AI training','Google and SEO','Reviews','Social and ads','Care plan'];
+document.getElementById('q-opts').innerHTML=opts.map((o,i)=>`<label><input type="checkbox" id="q-o${i}" value="${o}">${o}</label>`).join('');
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+document.getElementById('qf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target,v=id=>document.getElementById(id).value.trim(),done=document.getElementById('done');
+  if(!v('q-name')||!v('q-phone')){done.textContent='Please add your name and phone number so I can call you back.';return}
+  const picked=[...f.querySelectorAll('#q-opts input:checked')].map(x=>x.value).join(', ')||'Not sure yet';
+  const body=`Name: ${v('q-name')}\nBusiness: ${v('q-biz')}\nPhone: ${v('q-phone')}\nEmail: ${v('q-email')}\nInterested in: ${picked}\n\n${v('q-msg')}`;
+  location.href='mailto:justin722c@gmail.com?subject='+encodeURIComponent('Website request from '+(v('q-biz')||v('q-name')))+'&body='+encodeURIComponent(body);
+  done.textContent='Your email app should open with everything filled in. If it does not, call or text Justin at (903) 347-8472.';
+});
+}
+</script>
+</body>
+</html>
