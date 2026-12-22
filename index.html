@@ -245,6 +245,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--or)}
     <div class="code">FOUNDING50<small>Enter this code when you order</small></div>
   </div>
   <div class="pk" id="pkgs"></div>
+  <p class="lead" style="font-size:14px;margin-top:12px">Prices are plus Texas sales tax, added at checkout.</p>
   <div class="care" id="care"></div>
   <div class="faq" id="faq"></div>
 </div></section>
@@ -371,8 +372,8 @@ document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><h3>$
 
 /* Agent packages. To take payment online, paste a Stripe Payment Link into pay. Empty pay sends people to the contact form with the package checked. */
 const pkgs=[
-  {id:'Agent Starter',k:'Most agents start here',p:497,f:249,m:'+ $39/month care plan',l:['One-page branded site with your bio and photo','Contact and lead form sent to your phone and email','Your own .com domain','Texas broker info, IABS and Consumer Protection Notice links','Looks great on phones'],pay:''},
-  {id:'Agent Pro',k:'Best value',hot:1,p:997,f:499,m:'+ $59/month care plan',l:['Everything in Starter','Buyer and seller pages','2 listing pages included','Google Business Profile setup','Leads sent to your CRM'],pay:''},
+  {id:'Agent Starter',k:'Most agents start here',p:497,f:'248.50',m:'+ $39/month care plan',l:['One-page branded site with your bio and photo','Contact and lead form sent to your phone and email','Your own .com domain','Texas broker info, IABS and Consumer Protection Notice links','Looks great on phones'],pay:''},
+  {id:'Agent Pro',k:'Best value',hot:1,p:997,f:'498.50',m:'+ $59/month care plan',l:['Everything in Starter','Buyer and seller pages','2 listing pages included','Google Business Profile setup','Leads sent to your CRM'],pay:''},
   {id:'Listing site',k:'One property',p:199,m:'$149 for care plan members',l:['A website for one listing, like 4141 Plateau Dr','Photos, features and map','Showing request button','Easy to share on Facebook and by text'],pay:''},
   {id:'IDX search',k:'Add-on',p:250,m:'+ the IDX provider\'s monthly fee',l:['MLS home search on your site','Set up with your new broker\'s approval','Search results branded to you'],pay:''}
 ];
