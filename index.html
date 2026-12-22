@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smith Web Build</title>
-<meta name="claude:search" content="Business website for a local web designer: custom websites, AI phone answering and automation training, photography and video editing, logo and branding, local search and reviews for small companies. Dark blue and orange poster style with a photo, service list, past work and a quote request form. Also called a web agency landing page or freelancer portfolio.">
+<meta name="claude:search" content="Business website for a local web designer: custom websites, real estate agent website packages with prices and a discount code, AI phone answering and automation training, photography and video editing, logo and branding, local search and reviews for small companies. Dark blue and orange poster style with a photo, service list, past work and a quote request form. Also called a web agency landing page or freelancer portfolio.">
 <meta name="description" content="Smith Web Build: custom websites, AI automation, photography, video and logo design for local businesses in Edgewood, TX and East Texas. Justin Smith builds your site, sets up AI that answers your calls, and comes by in person to help.">
 <meta property="og:title" content="Smith Web Build | Websites and AI for local businesses">
 <meta property="og:description" content="Websites, local search and AI phone answering for East Texas businesses, from Justin Smith in Edgewood, TX.">
@@ -150,6 +150,39 @@ form .btn{grid-column:1/-1}
 #done{grid-column:1/-1;color:var(--mute);font-size:14px}
 @media(max-width:760px){.contact .in,form{grid-template-columns:1fr}}
 
+
+/* agents */
+.agents{background:var(--bg)}
+.found{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center;background:var(--or);color:#1a1300;border-radius:16px;padding:clamp(20px,3vw,32px);margin-top:32px}
+.found h3{font-size:clamp(22px,2.6vw,28px)}
+.found p{margin-top:6px;max-width:64ch}
+.code{font:800 22px Montserrat,sans-serif;background:#fff;border:2px dashed #1a1300;border-radius:12px;padding:12px 18px;text-align:center}
+.code small{display:block;font:600 13px Inter,sans-serif}
+@media(max-width:700px){.found{grid-template-columns:1fr}}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:24px}
+.pkg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.pkg.hot{border:2px solid var(--bl)}
+.pkg .k{font-size:13px;font-weight:700;color:var(--bl)}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.price b{font:900 38px/1 Montserrat,sans-serif}
+.price s{color:var(--mute);font-size:17px}
+.price span{color:var(--mute);font-size:14px;width:100%}
+.pkg ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px;flex:1}
+.pkg .btn{margin-top:6px}
+.pkg .btn.bl{background:var(--bl);color:#fff}.pkg .btn.bl:hover{background:var(--bl2)}
+.care{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.care>div{background:var(--nv);color:#fff;border-radius:16px;padding:clamp(20px,3vw,32px)}
+.care h3{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.care h3 span{color:var(--or)}
+.care ul{margin:12px 0 0;padding-left:18px;color:#c9d6f2}
+.care li{margin-bottom:6px}
+.care li b{color:#fff}
+@media(max-width:760px){.care{grid-template-columns:1fr}}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 28px;margin-top:32px}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0}
+.faq summary{font-weight:700;cursor:pointer;min-height:28px}
+.faq p{color:var(--mute);margin-top:8px;font-size:15px}
+#q-code{text-transform:uppercase}
 footer{background:#071330;color:#c9d6f2;font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding:28px max(5vw,16px);max-width:1300px}
 footer a{text-decoration:none}footer a:hover{color:var(--or)}
@@ -166,7 +199,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--or)}
     <span>SMITH<small>WEB BUILD</small></span>
   </a>
   <nav aria-label="Main">
-    <a href="#services">Services</a><a href="#ai">AI automation</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#services">Services</a><a href="#agents">Agent websites</a><a href="#ai">AI automation</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn or" href="tel:+19033478472">Call (903) 347-8472</a>
 </div></header>
@@ -202,6 +235,18 @@ footer a{text-decoration:none}footer a:hover{color:var(--or)}
   <h2>What I do for your business</h2>
   <p class="lead">One local person for your website, photos, video, logo, Google presence and the AI tools that keep leads from slipping through the cracks.</p>
   <div class="grid" id="svcs"></div>
+</div></section>
+
+<section class="band agents" id="agents"><div class="in">
+  <h2>Branded websites for real estate agents</h2>
+  <p class="lead">Moving brokerages or tired of a cookie-cutter IDX page? Get a site with your name, your photo and your brand that you keep no matter where you hang your license. Built in Texas, with the broker info and notices TREC requires.</p>
+  <div class="found">
+    <div><h3>Founding client offer: half off setup</h3><p>For my first 5 agents. You get 50% off Agent Starter or Agent Pro setup and your first month of the care plan free. In return I ask for a short review, permission to show your site, and an introduction to one agent who needs a site.</p></div>
+    <div class="code">FOUNDING50<small>Enter this code when you order</small></div>
+  </div>
+  <div class="pk" id="pkgs"></div>
+  <div class="care" id="care"></div>
+  <div class="faq" id="faq"></div>
 </div></section>
 
 <section class="band work" id="work"><div class="in">
@@ -245,6 +290,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--or)}
     <label>Phone<input id="q-phone" name="phone" type="tel" required autocomplete="tel"></label>
     <label>Email<input id="q-email" name="email" type="email" autocomplete="email"></label>
     <fieldset><legend>What can I help with?</legend><div class="opts" id="q-opts"></div></fieldset>
+    <label class="f">Discount code<input id="q-code" name="code" placeholder="Optional, for example FOUNDING50" autocomplete="off"></label>
     <label class="f">Anything else?<textarea id="q-msg" name="message" placeholder="What does your business do, and what would you like fixed or built?"></textarea></label>
     <button class="btn or" type="submit">Send my request</button>
     <p id="done" aria-live="polite">This opens your email app with your request filled in. Prefer to talk? Call or text (903) 347-8472.</p>
@@ -322,9 +368,39 @@ const steps=[
 ];
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
-const opts=['New website','Website redo','Photo and video','Branding and logo','AI phone answering','AI training','Google and SEO','Reviews','Social and ads','Care plan'];
+
+/* Agent packages. To take payment online, paste a Stripe Payment Link into pay. Empty pay sends people to the contact form with the package checked. */
+const pkgs=[
+  {id:'Agent Starter',k:'Most agents start here',p:497,f:249,m:'+ $39/month care plan',l:['One-page branded site with your bio and photo','Contact and lead form sent to your phone and email','Your own .com domain','Texas broker info, IABS and Consumer Protection Notice links','Looks great on phones'],pay:''},
+  {id:'Agent Pro',k:'Best value',hot:1,p:997,f:499,m:'+ $59/month care plan',l:['Everything in Starter','Buyer and seller pages','2 listing pages included','Google Business Profile setup','Leads sent to your CRM'],pay:''},
+  {id:'Listing site',k:'One property',p:199,m:'$149 for care plan members',l:['A website for one listing, like 4141 Plateau Dr','Photos, features and map','Showing request button','Easy to share on Facebook and by text'],pay:''},
+  {id:'IDX search',k:'Add-on',p:250,m:'+ the IDX provider\'s monthly fee',l:['MLS home search on your site','Set up with your new broker\'s approval','Search results branded to you'],pay:''}
+];
+document.getElementById('pkgs').innerHTML=pkgs.map(x=>`<article class="pkg${x.hot?' hot':''}"><span class="k">${x.k}</span><h3>${x.id}</h3>
+  <div class="price">${x.f?`<b>$${x.f}</b><s>$${x.p}</s>`:`<b>$${x.p}</b>`}<span>${x.f?'Founding setup price':'One-time setup'}<br>${x.m}</span></div>
+  <ul>${x.l.map(i=>`<li>${i}</li>`).join('')}</ul>
+  <a class="btn ${x.hot?'or':'bl'}" href="${x.pay||'#contact'}" data-pkg="${x.id}"${x.pay?' target="_blank" rel="noopener"':''}>${x.pay?'Order now':x.f?'Claim my spot':'Get started'}</a></article>`).join('');
+const care=[
+  ['Starter care','$39/mo',['<b>Always online and secure</b>, with the padlock in Chrome','<b>Your domain renewed</b> every year, so it never expires','<b>Up to 2 edits a month</b>: new photo, bio, phone or sold sign. Just text me','<b>Leads go straight to you</b>, and I check your form works every month','<b>Broker change updates</b> at no charge if you switch brokerages']],
+  ['Pro care','$59/mo',['<b>Everything in Starter care</b>','<b>Up to 5 edits a month</b>','<b>One new listing page</b> every month','<b>Google Business Profile upkeep</b>: hours, photos and a monthly post','<b>Monthly text</b> with your visitors and leads']]
+];
+document.getElementById('care').innerHTML=care.map(c=>`<div><h3>${c[0]}<span>${c[1]}</span></h3><ul>${c[2].map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+const faq=[
+  ['Is there a contract?','No. The care plan is month to month, and you can cancel any time.'],
+  ['What happens if I cancel?','You keep your domain and I hand over your site files. It\'s your site.'],
+  ['How fast can my site be ready?','Usually within a week of getting your photo, bio and brokerage info.'],
+  ['Do I need IDX?','Not always. A strong branded site with listing pages wins plenty of leads. IDX is there if you want MLS search and your broker allows it.']
+];
+document.getElementById('faq').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+const opts=['Agent Starter','Agent Pro','Listing site','IDX search','New website','Website redo','Photo and video','Branding and logo','AI phone answering','AI training','Google and SEO','Reviews','Social and ads','Care plan'];
 document.getElementById('q-opts').innerHTML=opts.map((o,i)=>`<label><input type="checkbox" id="q-o${i}" value="${o}">${o}</label>`).join('');
 
+document.getElementById('pkgs').addEventListener('click',e=>{
+  const a=e.target.closest('a[data-pkg]');if(!a||a.target)return;
+  const c=[...document.querySelectorAll('#q-opts input')].find(i=>i.value===a.dataset.pkg);if(c)c.checked=true;
+  const code=document.getElementById('q-code');if(!code.value&&a.closest('.pkg').querySelector('s'))code.value='FOUNDING50';
+});
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 document.getElementById('qf').addEventListener('submit',e=>{
@@ -332,7 +408,7 @@ document.getElementById('qf').addEventListener('submit',e=>{
   const f=e.target,v=id=>document.getElementById(id).value.trim(),done=document.getElementById('done');
   if(!v('q-name')||!v('q-phone')){done.textContent='Please add your name and phone number so I can call you back.';return}
   const picked=[...f.querySelectorAll('#q-opts input:checked')].map(x=>x.value).join(', ')||'Not sure yet';
-  const body=`Name: ${v('q-name')}\nBusiness: ${v('q-biz')}\nPhone: ${v('q-phone')}\nEmail: ${v('q-email')}\nInterested in: ${picked}\n\n${v('q-msg')}`;
+  const body=`Name: ${v('q-name')}\nBusiness: ${v('q-biz')}\nPhone: ${v('q-phone')}\nEmail: ${v('q-email')}\nInterested in: ${picked}\nDiscount code: ${v('q-code').toUpperCase()||'None'}\n\n${v('q-msg')}`;
   location.href='mailto:justin722c@gmail.com?subject='+encodeURIComponent('Website request from '+(v('q-biz')||v('q-name')))+'&body='+encodeURIComponent(body);
   done.textContent='Your email app should open with everything filled in. If it does not, call or text Justin at (903) 347-8472.';
 });
