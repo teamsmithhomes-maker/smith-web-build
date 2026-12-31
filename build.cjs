@@ -83,8 +83,13 @@ const raw={
  GRID:l.gallery.map((p,i)=>'<button data-photo="'+esc(p.id)+'" '+(i>5?'hidden':'')+'><img loading="lazy" src="'+esc(p.thumb)+'" alt="'+esc(p.alt)+'"></button>').join(''),
  FAQ:faq.map(([q,a])=>'<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>').join('')
 };
+// Keep bookmarked and printed links on the same path, including their campaign and section.
+const legacyHost='mabankcabin.netlify.app';
+const primary='https://mabankcabin.com';
+const routeToListing="if(location.hostname==="+JSON.stringify(legacyHost)+"){location.replace("+JSON.stringify(primary)+"+location.pathname+location.search+location.hash)}";
 const html=tpl.replace(/@@(\w+)@@/g,(_,tag)=>{if(tag in raw)return raw[tag];if(tag in l)return esc(l[tag]);throw Error(tag)}).replace(/\[i:(\w+)\]/g,(_,symbol)=>icon(symbol));
-write('dist/index.html',html);
+write('dist/index.html',html.replace('<script>const listing=', '<script>'+routeToListing+'\nconst listing='));
+write('dist/_redirects',['https','http'].map(protocol=>protocol+'://'+legacyHost+'/*  '+primary+'/:splat  301!').join('\n')+'\n');
 write('dist/robots.txt','User-agent: *\nAllow: /\n'+(l.canonical?'Sitemap: '+new URL('sitemap.xml',l.canonical).href+'\n':''));
 if(l.canonical)write('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+esc(l.canonical)+'</loc></url></urlset>');
 else fs.rmSync('dist/sitemap.xml',{force:true});
