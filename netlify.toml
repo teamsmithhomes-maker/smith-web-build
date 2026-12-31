@@ -16,3 +16,16 @@
   for = "/photos/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Keep shared listing links working when visitors use the original hostname.
+[[redirects]]
+  from = "https://mabankcabin.netlify.app/*"
+  to = "https://mabankcabin.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://mabankcabin.netlify.app/*"
+  to = "https://mabankcabin.com/:splat"
+  status = 301
+  force = true
