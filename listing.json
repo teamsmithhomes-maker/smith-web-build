@@ -1,0 +1,284 @@
+{
+  "id": "mabank_629",
+  "status": "For sale",
+  "price": 545000,
+  "street": "629 VZ County Road 2701",
+  "city": "Mabank",
+  "state": "TX",
+  "zip": "75147",
+  "county": "Van Zandt",
+  "acres": 23,
+  "approximate": true,
+  "beds": 3,
+  "baths": 1,
+  "year": 2024,
+  "cabin": "Platinum Cabin",
+  "barn": "New horse barn",
+  "sqft": null,
+  "mls": null,
+  "annualTaxes": null,
+  "agent": "Justin Smith",
+  "phone": "214-263-3964",
+  "license": "0760044",
+  "brokerage": "Briar Realty",
+  "logo": "photos/briar.webp",
+  "headshot": null,
+  "lender": "Ronna Smith",
+  "lenderCompany": "Service First Mortgage",
+  "lenderProfile": "https://sfmc.com/loan-officer/ronnasmith/",
+  "approvedApplication": null,
+  "iabs": "https://briarrealtytx.com/iabs/justin-smith.pdf",
+  "consumerNotice": "https://www.trec.texas.gov/sites/default/files/pdf-forms/CN%201-5_0.pdf",
+  "canonical": null,
+  "entrance": null,
+  "video": "walkthrough.mp4",
+  "guide": "Mabank-Property-Guide.pdf",
+  "hero": [
+    "house-and-pasture",
+    "porch-fireplace",
+    "aerial-property",
+    "house-porch",
+    "barn"
+  ],
+  "gallery": [
+    {
+      "id": "house-and-pasture",
+      "group": "Aerial",
+      "alt": "The cabin and carport with open land beyond",
+      "src": "photos/house-and-pasture.webp",
+      "thumb": "photos/house-and-pasture-sm.webp"
+    },
+    {
+      "id": "house-porch",
+      "group": "Exterior",
+      "alt": "Front steps and covered porch of the Platinum Cabin",
+      "src": "photos/house-porch.webp",
+      "thumb": "photos/house-porch-sm.webp"
+    },
+    {
+      "id": "porch-fireplace",
+      "group": "Exterior",
+      "alt": "Stone fireplace at the end of the timber porch",
+      "src": "photos/porch-fireplace.webp",
+      "thumb": "photos/porch-fireplace-sm.webp"
+    },
+    {
+      "id": "living-room",
+      "group": "Interior",
+      "alt": "Wood ceiling, ceiling fan and stairs from the main living area",
+      "src": "photos/living-room.webp",
+      "thumb": "photos/living-room-sm.webp"
+    },
+    {
+      "id": "kitchen",
+      "group": "Interior",
+      "alt": "Kitchen window framed by wood cabinets",
+      "src": "photos/kitchen.webp",
+      "thumb": "photos/kitchen-sm.webp"
+    },
+    {
+      "id": "loft-bedroom",
+      "group": "Upstairs",
+      "alt": "Upstairs space with a wood ceiling and low windows",
+      "src": "photos/loft-bedroom.webp",
+      "thumb": "photos/loft-bedroom-sm.webp"
+    },
+    {
+      "id": "barn",
+      "group": "Barn",
+      "alt": "The new horse barn from the yard",
+      "src": "photos/barn.webp",
+      "thumb": "photos/barn-sm.webp"
+    },
+    {
+      "id": "aerial-property",
+      "group": "Aerial",
+      "alt": "The cabin and nearby buildings seen from above the road",
+      "src": "photos/aerial-property.webp",
+      "thumb": "photos/aerial-property-sm.webp"
+    },
+    {
+      "id": "carport",
+      "group": "Exterior",
+      "alt": "Covered parking beside the cabin",
+      "src": "photos/carport.webp",
+      "thumb": "photos/carport-sm.webp"
+    },
+    {
+      "id": "house-front",
+      "group": "Exterior",
+      "alt": "Front elevation and wide porch steps",
+      "src": "photos/house-front.webp",
+      "thumb": "photos/house-front-sm.webp"
+    },
+    {
+      "id": "porch-view",
+      "group": "Exterior",
+      "alt": "View along the covered porch railing",
+      "src": "photos/porch-view.webp",
+      "thumb": "photos/porch-view-sm.webp"
+    },
+    {
+      "id": "porch-hearth",
+      "group": "Exterior",
+      "alt": "Stone hearth with wood siding and windows",
+      "src": "photos/porch-hearth.webp",
+      "thumb": "photos/porch-hearth-sm.webp"
+    },
+    {
+      "id": "kitchen-and-living-room",
+      "group": "Interior",
+      "alt": "Looking from the living room into the kitchen",
+      "src": "photos/kitchen-and-living-room.webp",
+      "thumb": "photos/kitchen-and-living-room-sm.webp"
+    },
+    {
+      "id": "kitchen-cabinets",
+      "group": "Interior",
+      "alt": "Corner cabinets and stainless refrigerator",
+      "src": "photos/kitchen-cabinets.webp",
+      "thumb": "photos/kitchen-cabinets-sm.webp"
+    },
+    {
+      "id": "pantry-and-kitchen",
+      "group": "Interior",
+      "alt": "Pantry shelving beside the kitchen",
+      "src": "photos/pantry-and-kitchen.webp",
+      "thumb": "photos/pantry-and-kitchen-sm.webp"
+    },
+    {
+      "id": "living-room-and-laundry",
+      "group": "Interior",
+      "alt": "Seating area beside the stacked laundry nook",
+      "src": "photos/living-room-and-laundry.webp",
+      "thumb": "photos/living-room-and-laundry-sm.webp"
+    },
+    {
+      "id": "laundry-room",
+      "group": "Interior",
+      "alt": "Stacked washer and dryer beside the stairs",
+      "src": "photos/laundry-room.webp",
+      "thumb": "photos/laundry-room-sm.webp"
+    },
+    {
+      "id": "bedroom",
+      "group": "Interior",
+      "alt": "Main level bedroom with wide windows",
+      "src": "photos/bedroom.webp",
+      "thumb": "photos/bedroom-sm.webp"
+    },
+    {
+      "id": "bedroom-window",
+      "group": "Interior",
+      "alt": "View across the main level bedroom toward the doorway",
+      "src": "photos/bedroom-window.webp",
+      "thumb": "photos/bedroom-window-sm.webp"
+    },
+    {
+      "id": "bathroom",
+      "group": "Interior",
+      "alt": "Bathroom vanity and mirror",
+      "src": "photos/bathroom.webp",
+      "thumb": "photos/bathroom-sm.webp"
+    },
+    {
+      "id": "staircase",
+      "group": "Upstairs",
+      "alt": "Wood staircase next to the main level bedroom",
+      "src": "photos/staircase.webp",
+      "thumb": "photos/staircase-sm.webp"
+    },
+    {
+      "id": "kitchen-from-loft",
+      "group": "Upstairs",
+      "alt": "Looking down at the kitchen from upstairs",
+      "src": "photos/kitchen-from-loft.webp",
+      "thumb": "photos/kitchen-from-loft-sm.webp"
+    },
+    {
+      "id": "loft-bedroom-with-decor",
+      "group": "Upstairs",
+      "alt": "Furnished upstairs space beneath a sloping wood ceiling",
+      "src": "photos/loft-bedroom-with-decor.webp",
+      "thumb": "photos/loft-bedroom-with-decor-sm.webp"
+    },
+    {
+      "id": "house-side",
+      "group": "Exterior",
+      "alt": "Side elevation with two rows of windows",
+      "src": "photos/house-side.webp",
+      "thumb": "photos/house-side-sm.webp"
+    },
+    {
+      "id": "house-and-shed",
+      "group": "Exterior",
+      "alt": "Back deck and detached shed",
+      "src": "photos/house-and-shed.webp",
+      "thumb": "photos/house-and-shed-sm.webp"
+    },
+    {
+      "id": "cedar-deck",
+      "group": "Exterior",
+      "alt": "Outdoor seating along the back deck",
+      "src": "photos/cedar-deck.webp",
+      "thumb": "photos/cedar-deck-sm.webp"
+    },
+    {
+      "id": "deck-and-gazebo",
+      "group": "Exterior",
+      "alt": "View along the deck to the shaded seating area",
+      "src": "photos/deck-and-gazebo.webp",
+      "thumb": "photos/deck-and-gazebo-sm.webp"
+    },
+    {
+      "id": "gazebo",
+      "group": "Exterior",
+      "alt": "Seating under the canopy on the back deck",
+      "src": "photos/gazebo.webp",
+      "thumb": "photos/gazebo-sm.webp"
+    },
+    {
+      "id": "greenhouse-entrance",
+      "group": "Exterior",
+      "alt": "Back steps and deck railing",
+      "src": "photos/greenhouse-entrance.webp",
+      "thumb": "photos/greenhouse-entrance-sm.webp"
+    },
+    {
+      "id": "garden-beds",
+      "group": "Land",
+      "alt": "Garden beds and fence in view of the open fields",
+      "src": "photos/garden-beds.webp",
+      "thumb": "photos/garden-beds-sm.webp"
+    },
+    {
+      "id": "pasture-and-barn",
+      "group": "Land",
+      "alt": "Open ground next to the barn",
+      "src": "photos/pasture-and-barn.webp",
+      "thumb": "photos/pasture-and-barn-sm.webp"
+    },
+    {
+      "id": "outbuilding",
+      "group": "Barn",
+      "alt": "Detached white shed behind the cabin",
+      "src": "photos/outbuilding.webp",
+      "thumb": "photos/outbuilding-sm.webp"
+    },
+    {
+      "id": "aerial-homestead",
+      "group": "Aerial",
+      "alt": "Rear view of the cabin, deck, shed and carport from above",
+      "src": "photos/aerial-homestead.webp",
+      "thumb": "photos/aerial-homestead-sm.webp"
+    },
+    {
+      "id": "fields",
+      "group": "Land",
+      "alt": "Open fields looking back toward the cabin",
+      "src": "photos/fields.webp",
+      "thumb": "photos/fields-sm.webp"
+    }
+  ],
+  "email": "teamsmithhomes@gmail.com"
+}
