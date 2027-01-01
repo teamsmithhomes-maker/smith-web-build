@@ -84,3 +84,9 @@ form details .fields{padding-bottom:1rem}
 #popup .fine a,.formcard .fine a{text-decoration:underline}
 .legal a{font-size:max(16px,1rem)}
 .btn:disabled{opacity:.65;cursor:wait}
+/* Keep both sides of the yellow outline in view on the land tour. */
+.stage [data-photo="aerial-property"] img{aspect-ratio:auto;width:100%;transform:none}
+#grid.landscape{grid-template-columns:repeat(2,minmax(0,1fr))}
+#grid.landscape button{aspect-ratio:16/9;grid-column:auto}
+@media(max-width:650px){#grid.landscape{grid-template-columns:minmax(0,1fr)}}
+.grid [data-photo="aerial-property"] img,.grid [data-photo="fields"] img{transform:none}

@@ -93,9 +93,18 @@
     {
       "id": "aerial-property",
       "group": "Aerial",
-      "alt": "The cabin and nearby buildings seen from above the road",
+      "alt": "Cabin, carport and horse barn from the road. Yellow lines show approximate boundaries.",
       "src": "photos/aerial-property.webp",
-      "thumb": "photos/aerial-property-sm.webp"
+      "thumb": "photos/aerial-property-sm.webp",
+      "outlined": true
+    },
+    {
+      "id": "fields",
+      "group": "Land",
+      "alt": "Looking across the pasture toward the cabin. Yellow lines show approximate boundaries.",
+      "src": "photos/fields.webp",
+      "thumb": "photos/fields-sm.webp",
+      "outlined": true
     },
     {
       "id": "carport",
@@ -271,13 +280,6 @@
       "alt": "Rear view of the cabin, deck, shed and carport from above",
       "src": "photos/aerial-homestead.webp",
       "thumb": "photos/aerial-homestead-sm.webp"
-    },
-    {
-      "id": "fields",
-      "group": "Land",
-      "alt": "Open fields looking back toward the cabin",
-      "src": "photos/fields.webp",
-      "thumb": "photos/fields-sm.webp"
     }
   ],
   "email": "teamsmithhomes@gmail.com"

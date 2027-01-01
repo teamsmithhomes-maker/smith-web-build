@@ -74,3 +74,18 @@ test('iOS and Android messages use the right number and preserve text',()=>{
  assert.equal(sms('Monday & Tuesday?'),'sms:+12142633964'+(userAgent==='iPhone'?'&':'?')+'body=Monday%20%26%20Tuesday%3F')
  }
 });
+
+test('Acreage and outlined photos agree across the tour, filters and viewer',()=>{
+ assert.ok(!/about\s+23\s+acres/i.test(src));
+ assert.ok(src.includes('<h1>A cabin on<br><em>'+l.acres+' acres</em></h1>'));
+
+ const js=fs.readFileSync('site.js','utf8');
+ const inGroup=vm.runInNewContext(js.slice(js.indexOf('function inGroup('),js.indexOf('function filter('))+';inGroup');
+ for(const id of ['aerial-property','fields']){
+  const photo=l.gallery.find(p=>p.id===id);
+  assert.match(photo.alt,/approximate boundaries/i);
+  for(const group of ['Land','Aerial','All'])assert.ok(inGroup(photo,group));
+  assert.ok(!inGroup(photo,'Interior'));
+  for(const file of [photo.src,photo.thumb])assert.ok(src.includes(file+'?v='));
+ }
+});

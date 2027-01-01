@@ -24,10 +24,15 @@ $$('[data-stop]').forEach(b=>b.onclick=()=>{
  $$('.stage').forEach(x=>x.hidden=x.id!==b.dataset.stop)
 });
 const mod=$('#lightbox'),popup=$('#popup'),more=$('#more');
+// Both marked views belong in the land and aerial galleries.
+function inGroup(p,g){
+ return g==='All'||p.group===g||(p.outlined&&(g==='Aerial'||g==='Land'))
+}
 function filter(g,expanded=false){
  group=g; let shown=0;
+ $('#grid').classList.toggle('landscape',g==='Aerial'||g==='Land');
  $$('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===g));
- $$('#grid button').forEach(b=>{let pass=g==='All'||getPhoto(b.dataset.photo).group===g;
+ $$('#grid button').forEach(b=>{let pass=inGroup(getPhoto(b.dataset.photo),g);
  if(pass)shown++;
  b.hidden=!pass||(!expanded&&shown>6)});
  more.hidden=shown<=6;more.setAttribute('aria-expanded',expanded);more.textContent=expanded?'Show fewer photos':'Show all '+shown+' photos'
@@ -39,7 +44,7 @@ function display(delta){
  let p=photos[selected];$('#full').src=file(p.src);$('#full').alt=p.alt;$('#caption').textContent=p.alt;$('#counter').textContent=(selected+1)+' / '+photos.length
 }
 function openImage(id,g='All'){
- photos=listing.gallery.filter(x=>g==='All'||x.group===g);
+ photos=listing.gallery.filter(x=>inGroup(x,g));
  selected=Math.max(0,photos.findIndex(x=>x.id===id));display(0);mod.showModal();track('gallery_view')
 }
 $('#allPhotos').onclick=()=>openImage(listing.hero[index]);

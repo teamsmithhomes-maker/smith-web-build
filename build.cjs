@@ -25,15 +25,22 @@ const Icons={
  barn:"M2 12l4-7 6-3 6 3 4 7M4 10v11h16V10M8 21v-9h8v9M8 12l8 9M16 12l-8 9M11 7h2v2h-2Z",
  home:"M2 11l10-9 10 9M4 10v11h16V10M10 21v-8h4v8M16 6V3h3v6"
 };
-const price=l.price.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}), addr=l.street+', '+l.city+', '+l.state+' '+l.zip, land=(l.approximate?'about ':'')+l.acres, number='+1'+l.phone.replace(/\D/g,''), pic=id=>l.gallery.find(x=>x.id===id), first=pic(l.hero[0]);
-const title=l.street+' | '+l.city+', '+l.state+' Cabin & Horse Barn', desc='Tour a '+l.year+' '+l.cabin+' with a new horse barn on '+land+' acres in '+l.city+', Texas. '+price+'. Watch the video or plan a visit with '+l.agent+', '+l.brokerage+'.';
+const price=l.price.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}), addr=l.street+', '+l.city+', '+l.state+' '+l.zip, number='+1'+l.phone.replace(/\D/g,''), pic=id=>l.gallery.find(x=>x.id===id), first=pic(l.hero[0]);
+// Refresh previously cached photos and social previews when the files change.
+const assetURL=file=>file+'?v='+require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join('dist',file))).digest('hex').slice(0,10);
+for(const p of l.gallery.filter(p=>p.outlined)){
+ p.src=assetURL(p.src);
+ p.thumb=assetURL(p.thumb);
+}
+const share=assetURL('share.jpg');
+const title=l.street+' | '+l.city+', '+l.state+' Cabin & Horse Barn', desc='Tour a '+l.year+' '+l.cabin+' with a new horse barn on '+l.acres+' acres in '+l.city+', Texas. '+price+'. Watch the video or plan a visit with '+l.agent+', '+l.brokerage+'.';
 const stages=[
  ['The cabin','porch-fireplace','Start at the porch fireplace','The stone fireplace sits under the covered porch. Walk inside the '+l.year+' '+l.cabin+' and you can see from the living room into the kitchen. Take the stairs for a different view of both.','Try the stairs and check the upstairs headroom. How would you use that space?','living-room','Look inside'],
- ['The land','aerial-property','Get your bearings from above','Start with the aerial photo, then stand on the back deck. The second view gives you a better feel for the distance between the cabin and the outbuildings. The listing covers '+land+' acres, subject to survey.','Which parts of the land would you like to walk? Ask me about the survey before relying on fence lines.','fields','See the fields'],
+ ['The land','aerial-property','Two views of the pasture','From the road, you can see the cabin and new horse barn with open pasture stretching out behind them. The second photo looks back across the field toward the cabin.','The yellow lines show approximate boundaries. A survey will confirm the property lines and final acreage.','fields','View from the pasture'],
  ['The barn','barn','Bring a tape measure','Walk from the cabin to the new horse barn, then circle back past the small shed and carport. If you’re bringing equipment, let’s measure the openings and check how much room you have to turn.','What do you need for water, access or storage? Bring your list and we’ll check it together.','pasture-and-barn','View the barn and land']
 ];
 const faq=[
- ['How much land comes with the cabin?','The property includes '+land+' acres. Ask me for the latest survey information. The aerial photos include neighboring land and don’t establish property lines.'],
+ ['Where are the property lines?','The cabin and pasture are part of a larger tract. The yellow lines in the aerial photos show the approximate boundaries. Ask me for the latest survey information.'],
  ['How is the upstairs counted?','The cabin is listed with '+l.beds+' bedrooms and '+l.baths+' bathroom. The upstairs is shown separately in the photos. I’ll confirm how it fits into the bedroom count and the documented living area before you rely on either.'],
  ['What’s outside the cabin?','There’s a covered porch with a stone fireplace, a deck, a new horse barn, a small shed behind the cabin and covered parking. Ask for the written list of items that stay with the property.'],
  ['Can I keep horses here?','The property has a new horse barn. Before making plans, check permitted uses, water, pasture conditions and fencing. I can help request available records and set up a closer look.'],
@@ -63,17 +70,18 @@ function form(type){
 }
 const data=l;
 const schema={'@context':'https://schema.org','@type':'RealEstateListing',name:title,description:desc,...(l.canonical?{url:l.canonical,image:l.gallery.slice(0,4).map(p=>new URL(p.src,l.canonical).href)}:{}),provider:{'@type':'RealEstateAgent',name:l.brokerage,telephone:number,employee:{'@type':'Person',name:l.agent}},offers:{'@type':'Offer',price:l.price,priceCurrency:'USD'},about:{'@type':'Residence',name:l.year+' '+l.cabin,address:{'@type':'PostalAddress',streetAddress:l.street,addressLocality:l.city,addressRegion:l.state,postalCode:l.zip,addressCountry:'US'}}};
-const facts=[['land',(l.approximate?'≈ ':'')+l.acres,'Acres'],['bed',l.beds,'Bedrooms'],['bath',l.baths,'Bathroom'+(l.baths===1?'':'s')],['home',l.year,l.cabin],['barn','New','Horse barn']];
+const facts=[['land',l.acres,'Acres'],['bed',l.beds,'Bedrooms'],['bath',l.baths,'Bathroom'+(l.baths===1?'':'s')],['home',l.year,l.cabin],['barn','New','Horse barn']];
 const icon=s=>'<svg class="icon" aria-hidden="true"><use href="#i-'+s+'"/></svg>';
 const tpl=read('template.html');
 const raw={
- TITLE:esc(title),SUMMARY:esc(desc),PRICE:esc(price),ADDRESS:esc(addr),LAND:esc(land),TEL:'tel:'+number,SMS:'sms:'+number+'?body='+encodeURIComponent('Hi Justin, I’m interested in '+l.street+' in '+l.city+'. Could we set up a time to see it?'),
+ TITLE:esc(title),SUMMARY:esc(desc),PRICE:esc(price),ADDRESS:esc(addr),TEL:'tel:'+number,SMS:'sms:'+number+'?body='+encodeURIComponent('Hi Justin, I’m interested in '+l.street+' in '+l.city+'. Could we set up a time to see it?'),
  FIRST:first.src,FIRSTALT:esc(first.alt),COUNT:l.gallery.length,TAX:l.annualTaxes??'',FORM:form('showing'),ASK:form('question'),GUIDE:form('guide'),
  LENDER:esc(l.approvedApplication||l.lenderProfile),LENDERNOTE:l.approvedApplication?'Opens the lender’s website':'Select Apply Online on Ronna’s page',
  PORTRAIT:'<img alt="" loading="lazy" class="'+(l.headshot?'portrait':'seal')+'" src="'+esc(l.headshot||l.logo)+'">',
  IABS:'<a href="'+esc(l.iabs)+'" target="_blank" rel="noopener noreferrer">TREC Information About Brokerage Services</a>',
  CANON:l.canonical?'<link rel="canonical" href="'+esc(l.canonical)+'"><meta property="og:url" content="'+esc(l.canonical)+'">':'',
- SHARE:l.canonical?esc(new URL('share.jpg',l.canonical).href):'share.jpg',
+ SHARE:l.canonical?esc(new URL(share,l.canonical).href):share,
+ FIELDS:esc(pic('fields').src),FIELDSALT:esc(pic('fields').alt),
  SCHEMA:JSON.stringify(schema).replaceAll('<','\\u003c'),CSS:read('style.css'),LOGIC:read('logic.js'),APP:read('site.js'),DATA:JSON.stringify(data).replaceAll('<','\\u003c'),
  ICONS:'<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>'+Object.entries(Icons).map(([id,d])=>'<symbol id="i-'+id+'" viewBox="0 0 24 24"><path d="'+d+'"/></symbol>').join('')+'</defs></svg>',
  FACTS:facts.map(([i,v,name])=>'<div class="stat">'+icon(i)+'<div><strong>'+esc(v)+'</strong><span>'+esc(name)+'</span></div></div>').join(''),

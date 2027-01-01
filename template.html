@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#153d31"><link rel="icon" href="@@logo@@">
 <meta property="og:title" content="@@TITLE@@"><meta property="og:type" content="website">
 <meta property="og:description" content="@@SUMMARY@@"><meta property="og:image" content="@@SHARE@@">
-<meta property="og:image:alt" content="Cabin on about 23 acres in Mabank, Texas">
+<meta property="og:image:alt" content="A cabin on @@acres@@ acres in @@city@@, Texas">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">@@CANON@@
 <script type="application/ld+json">@@SCHEMA@@</script>
@@ -28,7 +28,7 @@
 <div class="scenic"><img id="heroimg" src="@@FIRST@@" alt="@@FIRSTALT@@" fetchpriority="high"></div>
 <div class="wrap heroInner"><div class="intro">
 <p class="kicker pale"><span class="rule"></span>@@city@@, Texas</p>
-<h1>A cabin on<br><em>@@LAND@@ acres</em></h1>
+<h1>A cabin on<br><em>@@acres@@ acres</em></h1>
 <div class="address">[i:pin] @@street@@</div>
 <p class="ask">@@PRICE@@</p>
 <div class="actions"><a href="#showing" class="btn cream">[i:calendar] Request a Private Showing</a><button class="btn ghost" id="watch">[i:play] Watch the Tour</button></div>
@@ -61,7 +61,7 @@
 <p>Planning a stop in town? Browse the shops on <a href="https://mabankmarketstreet.com/" target="_blank" rel="noopener noreferrer">Market Street</a>, try <a href="https://mabankmarketstreet.com/listing-cat/food-drink/" target="_blank" rel="noopener noreferrer">Jalisco’s at 139 E Market Street</a> for lunch or pick up groceries at <a href="https://www.brookshires.com/store-information/Mabank/64" target="_blank" rel="noopener noreferrer">Brookshire’s on South 3rd</a>. US 175 and State Highway 198 serve the Mabank area.</p>
 <p class="fine">This map shows the town. I’ll confirm the correct entrance with you before your visit.</p>
 <a class="under" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Mabank%2C+TX+75147">[i:pin] Open Mabank in Maps</a></div>
-<div class="map"><img src="photos/fields.webp" alt="Open fields with the cabin in the distance" loading="lazy"><button class="btn cream" id="mapBtn">[i:pin] Load town map</button></div>
+<div class="map"><img src="@@FIELDS@@" alt="@@FIELDSALT@@" loading="lazy"><button class="btn cream" id="mapBtn">[i:pin] Load town map</button></div>
 </section>
 <section id="guide" class="sand"><div class="wrap block pair">
 <div class="book"><img src="guide-cover.webp" loading="lazy" alt="Cover of The Complete Property Guide to @@street@@"></div>
@@ -97,7 +97,7 @@
 <div class="actions"><a href="@@TEL@@" class="under">[i:phone] @@phone@@</a><a class="under" href="@@SMS@@">[i:message] Text Justin</a></div></div>
 <div class="formcard" id="showForm">@@FORM@@</div></div></section>
 </main>
-<footer><div class="wrap foot"><div><strong>@@agent@@ · @@brokerage@@</strong><p>Texas real estate license @@license@@<br>Equal Housing Opportunity</p></div><div class="legal"><a href="@@consumerNotice@@" target="_blank" rel="noopener noreferrer">TREC Consumer Protection Notice</a>@@IABS@@<button class="link" id="privacy">Privacy &amp; contact choices</button></div></div><div class="wrap fine footnote">Property information and approximate acreage are subject to verification. Photographs show the property and surrounding land. No boundaries or included personal property are implied.</div></footer>
+<footer><div class="wrap foot"><div><strong>@@agent@@ · @@brokerage@@</strong><p>Texas real estate license @@license@@<br>Equal Housing Opportunity</p></div><div class="legal"><a href="@@consumerNotice@@" target="_blank" rel="noopener noreferrer">TREC Consumer Protection Notice</a>@@IABS@@<button class="link" id="privacy">Privacy &amp; contact choices</button></div></div><div class="wrap fine footnote">Photos include neighboring land. Yellow lines show approximate boundaries. A survey will confirm the property lines and acreage. Verify property details and which items convey.</div></footer>
 <nav class="mobile" aria-label="Contact Justin"><a href="@@TEL@@">[i:phone] Call</a><a href="@@SMS@@">[i:message] Text</a><a class="btn solid" href="#showing">Request a Showing</a></nav>
 <dialog id="lightbox" aria-labelledby="caption"><button class="x" aria-label="Close gallery" data-close>[i:close]</button>
 <button data-next="-1" aria-label="Previous photo">[i:left]</button><img id="full" alt=""><button data-next="1" aria-label="Next photo">[i:right]</button>
